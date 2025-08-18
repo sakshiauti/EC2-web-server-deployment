@@ -2,13 +2,6 @@ provider "aws" {
   region = var.aws_region
 }
 
-# resource "aws_vpc" "newvpc" {
-#   cidr_block = var.vpc_cidr_block
-#   tags = {
-#     Name = "NewVPC"
-#   }
-# }
-
 //data sources read-only lookups)
 //default VPC lookup to attach our sg correctly
 //find latest Amazon Linux 2023 AMI(amazon machine linux machine image)
@@ -114,3 +107,4 @@ resource "aws_instance" "web" {
       ManagedBy = "Terraform"
     }
 }
+
